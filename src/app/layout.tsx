@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const siteUrl = "https://abduljalal-yusuf-nadabo.vercel.app";
-const title = "Abduljalal Yusuf Nadabo | Pharmacist, Vaccinologist & Global Health";
+const title = "Abduljalal Yusuf Nadabo | Pharmacist & Vaccinologist";
 const description = "Abduljalal Yusuf Nadabo is a pharmacist and vaccinologist working across vaccine innovation, regulatory science, immunisation systems and global health research.";
 
 export const metadata: Metadata = {
@@ -23,12 +23,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     type: "profile"
   },
-  twitter: {
-    card: "summary",
-    title,
-    description,
-    creator: "@ajnadabo"
-  },
+  twitter: { card: "summary", title, description, creator: "@ajnadabo" },
   authors: [{ name: "Abduljalal Yusuf Nadabo" }],
   category: "science"
 };
@@ -46,8 +41,12 @@ const person = {
     "https://x.com/ajnadabo",
     "https://www.linkedin.com/in/abduljalal-nadabo-16b153196/"
   ],
-  alumniOf: { "@type": "CollegeOrUniversity", name: "University of Siena" },
-  knowsAbout: ["Vaccinology", "Vaccine innovation", "Pharmaceutical regulatory affairs", "Pharmacovigilance", "Immunisation systems", "Global health"]
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "University of Siena" },
+    { "@type": "CollegeOrUniversity", name: "Ahmadu Bello University" },
+    { "@type": "CollegeOrUniversity", name: "Stellenbosch University" }
+  ],
+  knowsAbout: ["Vaccinology", "Vaccine innovation", "Pharmaceutical regulatory affairs", "Pharmacovigilance", "Immunisation systems", "Global health research"]
 };
 
 const website = {
