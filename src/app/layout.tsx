@@ -3,7 +3,7 @@ import "./globals.css";
 
 const siteUrl = "https://abduljalal-yusuf-nadabo.vercel.app";
 const title = "Abduljalal Yusuf Nadabo | Pharmacist & Vaccinologist";
-const description = "Abduljalal Yusuf Nadabo is a pharmacist and vaccinologist working across vaccine innovation, regulatory science, immunisation systems and global health research.";
+const description = "Abduljalal Yusuf Nadabo is a pharmacist and vaccinologist working across vaccine innovation, regulatory science, immunisation and global health research.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
