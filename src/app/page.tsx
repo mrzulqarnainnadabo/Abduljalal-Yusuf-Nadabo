@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUpRight, Linkedin, Mail, Microscope, Globe2 } from "lucide-react";
-import { profile, publications, manuscripts } from "@/data/profile";
+import { profile, publications } from "@/data/profile";
 
 export default function Home() {
   return (
@@ -65,9 +65,9 @@ export default function Home() {
         <div className="section-kicker"><span>03 / RESEARCH RECORD</span><span>PUBLICATIONS & SCHOLARSHIP</span></div>
         <div className="section-heading"><h2>Research & writing<span>.</span></h2><p>Published work is separated from manuscripts still in review or preparation.</p></div>
         <div className="publication-list">
-          {publications.map((item, index) => <article key={item.title}><span className="pub-index">0{index + 1}</span><div><h3>{item.title}</h3><p>{item.venue} · {item.year}</p></div><span className="pub-status">{item.status}</span>{item.doi ? <a href={"https://doi.org/" + item.doi} target="_blank" rel="noreferrer" aria-label={"Open DOI for " + item.title}><ArrowUpRight size={17}/></a> : <span/>}</article>)}
+          {publications.slice(0, 4).map((item, index) => <article key={item.title}><span className="pub-index">0{index + 1}</span><div><h3>{item.title}</h3><p>{item.venue} · {item.year}</p></div><span className="pub-status">{item.status}</span>{item.doi ? <a href={"https://doi.org/" + item.doi} target="_blank" rel="noreferrer" aria-label={"Open DOI for " + item.title}><ArrowUpRight size={17}/></a> : <span/>}</article>)}
         </div>
-        <div className="manuscript-note"><span>IN PROGRESS</span>{manuscripts.map((item) => <p key={item.title}>{item.title} <small>{item.status}</small></p>)}</div>
+        <p className="publication-summary">Also on record: 1 accepted paper · 2 manuscripts under review · 1 prepared for submission.</p>
       </section>
 
       <section className="profile-note">
