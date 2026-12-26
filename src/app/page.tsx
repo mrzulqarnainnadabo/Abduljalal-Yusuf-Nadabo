@@ -32,7 +32,7 @@ export default function Home() {
           <div className="art-node node-a"/><div className="art-node node-b"/><div className="art-node node-c"/>
           <div className="art-label label-a">VACCINE<br/>PLATFORMS</div>
           <div className="art-label label-b">EVIDENCE → POLICY</div>
-          <div className="art-coordinate">06° / 12° N · 08° / 04° E</div>
+          <div className="art-coordinate">NIGERIA · GLOBAL HEALTH</div>
         </div>
         <div className="hero-bottom"><span>INDEPENDENT SCIENTIFIC PRACTICE</span><span>SCROLL TO EXPLORE <ArrowDown size={12}/></span></div>
       </section>
