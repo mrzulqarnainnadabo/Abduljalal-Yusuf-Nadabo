@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Linkedin, Mail, Microscope, ShieldCheck, Globe2 } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Linkedin, Mail, Microscope, Globe2 } from "lucide-react";
 import { profile, publications, manuscripts } from "@/data/profile";
 
 export default function Home() {
