@@ -1,15 +1,14 @@
-import { ArrowDown, ArrowUpRight, Linkedin, Mail, Microscope, Globe2 } from "lucide-react";
 import { profile, publications } from "@/data/profile";
 
 export default function Home() {
   return (
     <main id="top">
       <header className="topbar">
-        <a className="wordmark" href="#top" aria-label="Abduljalal Yusuf Nadabo home">Abduljalal <span>Nadabo</span></a>
+        <a className="wordmark" href="#top">Abduljalal <span>Nadabo</span></a>
         <nav aria-label="Main navigation">
           <a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a>
         </nav>
-        <a className="nav-contact" href="#connect">Let’s connect <ArrowUpRight size={15}/></a>
+        <a className="nav-contact" href="#connect">Let’s connect <span aria-hidden="true">↗</span></a>
       </header>
 
       <section className="hero">
@@ -18,12 +17,12 @@ export default function Home() {
           <h1>Advancing vaccine innovation<span>.</span><br/><em>Strengthening health systems.</em></h1>
           <p className="hero-intro">{profile.summary}</p>
           <div className="hero-links">
-            <a className="button-primary" href="#work">Explore selected work <ArrowDown size={16}/></a>
-            <a className="text-link" href="#connect">Discuss a collaboration <ArrowUpRight size={16}/></a>
+            <a className="button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+            <a className="text-link" href="#connect">Discuss a collaboration <span aria-hidden="true">↗</span></a>
           </div>
           <div className="hero-meta"><span>NIGERIA</span><span>RESEARCH / POLICY / IMPLEMENTATION</span></div>
         </div>
-        <div className="hero-art" aria-label="Abstract scientific illustration representing vaccine research and global health">
+        <div className="hero-art" role="img" aria-label="Abstract scientific illustration representing vaccine research and global health">
           <div className="art-caption">SCIENCE INTO ACCESS <span>01 — 03</span></div>
           <div className="art-grid"/>
           <div className="art-ring ring-a"/><div className="art-ring ring-b"/>
@@ -34,7 +33,7 @@ export default function Home() {
           <div className="art-label label-b">EVIDENCE → POLICY</div>
           <div className="art-coordinate">NIGERIA · GLOBAL HEALTH</div>
         </div>
-        <div className="hero-bottom"><span>INDEPENDENT SCIENTIFIC PRACTICE</span><span>SCROLL TO EXPLORE <ArrowDown size={12}/></span></div>
+        <div className="hero-bottom"><span>INDEPENDENT SCIENTIFIC PRACTICE</span><span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
       </section>
 
       <section className="evidence" aria-label="Selected evidence">
@@ -57,7 +56,7 @@ export default function Home() {
       <section className="expertise" id="about">
         <div className="expertise-inner">
           <div className="section-kicker"><span>02 / AREAS OF PRACTICE</span><span>CONNECTED DISCIPLINES</span></div>
-          <div className="expertise-layout"><h2>Across the<br/><em>vaccine journey.</em></h2><div className="expertise-copy"><p>Connecting discovery, regulation, safety and delivery so promising health technologies can reach the people who need them.</p><div className="expertise-tags">{profile.expertise.map((item) => <span key={item}>{item}<ArrowUpRight size={12}/></span>)}</div></div></div>
+          <div className="expertise-layout"><h2>Across the<br/><em>vaccine journey.</em></h2><div className="expertise-copy"><p>Connecting discovery, regulation, safety and delivery so promising health technologies can reach the people who need them.</p><div className="expertise-tags">{profile.expertise.map((item) => <span key={item}>{item}<span aria-hidden="true">↗</span></span>)}</div></div></div>
         </div>
       </section>
 
@@ -65,22 +64,22 @@ export default function Home() {
         <div className="section-kicker"><span>03 / RESEARCH RECORD</span><span>PUBLICATIONS & SCHOLARSHIP</span></div>
         <div className="section-heading"><h2>Research & writing<span>.</span></h2><p>Published work is separated from manuscripts still in review or preparation.</p></div>
         <div className="publication-list">
-          {publications.slice(0, 4).map((item, index) => <article key={item.title}><span className="pub-index">0{index + 1}</span><div><h3>{item.title}</h3><p>{item.venue} · {item.year}</p></div><span className="pub-status">{item.status}</span>{item.doi ? <a href={"https://doi.org/" + item.doi} target="_blank" rel="noreferrer" aria-label={"Open DOI for " + item.title}><ArrowUpRight size={17}/></a> : <span/>}</article>)}
+          {publications.slice(0, 4).map((item, index) => <article key={item.title}><span className="pub-index">0{index + 1}</span><div><h3>{item.title}</h3><p>{item.venue} · {item.year}</p></div><span className="pub-status">{item.status}</span>{item.doi ? <a href={"https://doi.org/" + item.doi} target="_blank" rel="noreferrer" aria-label={"Open DOI for " + item.title}><span aria-hidden="true">↗</span></a> : <span/>}</article>)}
         </div>
         <p className="publication-summary">Also on record: 1 accepted paper · 2 manuscripts under review · 1 prepared for submission.</p>
       </section>
 
       <section className="profile-note">
-        <div className="profile-note-icon"><Microscope size={22}/></div>
+        <div className="profile-note-icon" aria-hidden="true"><span className="profile-mark">✳</span></div>
         <div><span className="section-label">ACADEMIC FOUNDATION</span><h2>Training grounded in science.</h2><div className="education"><p><strong>University of Siena</strong><span>Master in Vaccinology and Drug Development · 110/110</span></p><p><strong>Stellenbosch University · African STARS Fellow</strong><span>Advanced and Translational Training · 2026</span></p><p><strong>Ahmadu Bello University</strong><span>Bachelor of Pharmacy</span></p></div></div>
       </section>
 
       <section className="connect" id="connect">
-        <div className="connect-copy"><span className="section-label">OPEN TO COLLABORATION</span><h2>Let’s make the<br/><em>next step matter.</em></h2><p>Research partnerships, academic opportunities, technical advisory, speaking and global-health collaboration.</p><span className="location"><Globe2 size={14}/> Based in Nigeria · Working globally</span></div>
+        <div className="connect-copy"><span className="section-label">OPEN TO COLLABORATION</span><h2>Let’s make the<br/><em>next step matter.</em></h2><p>Research partnerships, academic opportunities, technical advisory, speaking and global-health collaboration.</p><span className="location">Based in Nigeria · Working globally</span></div>
         <div className="contact-list">
-          <a href={"mailto:" + profile.email + "?subject=Professional%20collaboration"}><Mail size={18}/><span><small>EMAIL</small>Start a conversation</span><ArrowUpRight size={18}/></a>
-          <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18}/><span><small>LINKEDIN</small>Professional profile</span><ArrowUpRight size={18}/></a>
-          <a href={profile.x} target="_blank" rel="noreferrer"><Globe2 size={18}/><span><small>X / TWITTER</small>@ajnadabo</span><ArrowUpRight size={18}/></a>
+          <a href={"mailto:" + profile.email + "?subject=Professional%20collaboration"}><span className="contact-mark" aria-hidden="true">✉</span><span><small>EMAIL</small>Start a conversation</span><span aria-hidden="true">↗</span></a>
+          <a href={profile.linkedin} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">in</span><span><small>LINKEDIN</small>Professional profile</span><ArrowUpRight size={18}/></a>
+          <a href={profile.x} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">𝕏</span><span><small>X / TWITTER</small>@ajnadabo</span><ArrowUpRight size={18}/></a>
         </div>
       </section>
       <footer><a className="wordmark" href="#top">Abduljalal <span>Nadabo</span></a><span>Pharmacist · Vaccinologist · Nigeria</span><a href="#top">Back to top ↑</a><small>© {new Date().getFullYear()} Abduljalal Yusuf Nadabo</small></footer>
