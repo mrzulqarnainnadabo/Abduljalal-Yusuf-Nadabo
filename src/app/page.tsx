@@ -56,7 +56,7 @@ export default function Home() {
       <section className="expertise" id="about">
         <div className="expertise-inner">
           <div className="section-kicker"><span>02 / AREAS OF PRACTICE</span><span>CONNECTED DISCIPLINES</span></div>
-          <div className="expertise-layout"><h2>Across the<br/><em>vaccine journey.</em></h2><div className="expertise-copy"><p>Connecting discovery, regulation, safety and delivery so promising health technologies can reach the people who need them.</p><div className="expertise-tags">{profile.expertise.map((item) => <span key={item}>{item}<span aria-hidden="true">↗</span></span>)}</div></div></div>
+          <div className="expertise-layout"><h2>Across the<br/><em>vaccine journey.</em></h2><div className="expertise-copy"><p>Connecting discovery, regulation, safety and delivery so promising health technologies can reach the people who need them.</p><div className="expertise-tags">{profile.expertise.map((item) => <span key={item}>{item}<span aria-hidden="true">↗</span></span>)}</div><div className="experience-strip"><div className="experience-label">SELECTED APPOINTMENTS</div><div className="experience-grid">{profile.appointments.map((item) => <article className="experience-item" key={item.role}><span>{item.period}</span><strong>{item.role}</strong><small>{item.organisation}</small></article>)}</div></div></div></div>
         </div>
       </section>
 
