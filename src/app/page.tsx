@@ -27,7 +27,7 @@ export default function Home() {
             <div className="art-orbit orbit-one"/><div className="art-orbit orbit-two"/><div className="art-orbit orbit-three"/>
             <div className="art-core"><Dna size={54} strokeWidth={1}/><span>VACCINE<br/>SYSTEMS</span></div>
             <span className="art-label label-a">01 / INNOVATION</span><span className="art-label label-b">02 / EVIDENCE</span><span className="art-label label-c">03 / DELIVERY</span>
-            <div className="art-coordinate">10°31' N<br/>07°26' E</div>
+            <div className="art-coordinate">10°31′ N<br/>07°26′ E</div>
           </div>
         </div>
         <div className="hero-bottom"><span>SCIENTIFIC PRACTICE / 01—06</span><span>FROM EVIDENCE TO IMPLEMENTATION <ArrowDownRight size={14}/></span></div>
@@ -62,7 +62,7 @@ export default function Home() {
       </section>
 
       <section className="contact section-wrap">
-        <p className="eyebrow">RESEARCH · PARTNERSHIPS · TECHNICAL ADVISORY</p><h2>Let's move evidence<br/><em>into action.</em></h2><a className="button button-light" href={`mailto:${profile.email}?subject=Research%20and%20technical%20collaboration`}>Connect with Abduljalal <ArrowUpRight size={16}/></a><span className="contact-email">{profile.email}</span>
+        <p className="eyebrow">RESEARCH · PARTNERSHIPS · TECHNICAL ADVISORY</p><h2>Let’s move evidence<br/><em>into action.</em></h2><a className="button button-light" href={`mailto:${profile.email}?subject=Research%20and%20technical%20collaboration`}>Connect with Abduljalal <ArrowUpRight size={16}/></a><span className="contact-email">{profile.email}</span>
       </section>
 
       <footer><a className="wordmark footer-mark" href="#home"><span>AYN</span><i>Scientific portfolio</i></a><p>Abduljalal Yusuf Nadabo · {profile.location}</p><a href="#home">Back to top ↑</a><small>Content based on the academic CV supplied for this portfolio. Last editorial review: December 2026.</small></footer>
