@@ -20,6 +20,12 @@ export const profile = {
     "Pharmacoepidemiology",
     "Research & teaching"
   ],
+  appointments: [
+    { period: "MAR 2021 — PRESENT", role: "Senior Pharmacist", organisation: "Kaduna State Ministry of Health" },
+    { period: "NOV 2025 — PRESENT", role: "Policy & Regulatory Advisor", organisation: "LunaVax" },
+    { period: "AUG 2026 — PRESENT", role: "Visiting Lecturer", organisation: "Centre for Vaccine Research and Biotechnology · FULafia" },
+    { period: "AUG — DEC 2025", role: "Global Health Medical Affairs Intern", organisation: "Novartis Private Healthcare Ltd." }
+  ],
   projects: [
     {
       index: "01",
