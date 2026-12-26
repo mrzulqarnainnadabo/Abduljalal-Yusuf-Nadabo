@@ -78,8 +78,8 @@ export default function Home() {
         <div className="connect-copy"><span className="section-label">OPEN TO COLLABORATION</span><h2>Let’s make the<br/><em>next step matter.</em></h2><p>Research partnerships, academic opportunities, technical advisory, speaking and global-health collaboration.</p><span className="location">Based in Nigeria · Working globally</span></div>
         <div className="contact-list">
           <a href={"mailto:" + profile.email + "?subject=Professional%20collaboration"}><span className="contact-mark" aria-hidden="true">✉</span><span><small>EMAIL</small>Start a conversation</span><span aria-hidden="true">↗</span></a>
-          <a href={profile.linkedin} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">in</span><span><small>LINKEDIN</small>Professional profile</span><ArrowUpRight size={18}/></a>
-          <a href={profile.x} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">𝕏</span><span><small>X / TWITTER</small>@ajnadabo</span><ArrowUpRight size={18}/></a>
+          <a href={profile.linkedin} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">in</span><span><small>LINKEDIN</small>Professional profile</span><span aria-hidden="true">↗</span></a>
+          <a href={profile.x} target="_blank" rel="noreferrer"><span className="contact-mark" aria-hidden="true">𝕏</span><span><small>X / TWITTER</small>@ajnadabo</span><span aria-hidden="true">↗</span></a>
         </div>
       </section>
       <footer><a className="wordmark" href="#top">Abduljalal <span>Nadabo</span></a><span>Pharmacist · Vaccinologist · Nigeria</span><a href="#top">Back to top ↑</a><small>© {new Date().getFullYear()} Abduljalal Yusuf Nadabo</small></footer>
